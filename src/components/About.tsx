@@ -54,7 +54,7 @@ export function About() {
                 </div>
 
                 <div className="relative z-10 mx-3 -mt-5 rounded-2xl border border-ink/10 bg-white px-5 py-4 shadow-[0_24px_48px_-12px_rgba(35,32,26,0.28)] sm:absolute sm:-right-6 sm:-top-8 sm:mx-0 sm:mt-0 sm:max-w-[250px] sm:rotate-2 md:-right-10">
-                  <p className="font-serif text-[15px] font-medium italic leading-snug text-ink sm:text-[16px]">
+                  <p className="font-serif text-[17px] font-medium italic leading-snug text-ink sm:text-[20px]">
                     «Блонды сами по себе не отваливаются, а выйти из чёрного — реально»
                   </p>
                 </div>
