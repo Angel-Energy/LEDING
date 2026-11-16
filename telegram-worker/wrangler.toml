@@ -1,0 +1,23 @@
+name = "kohairr-telegram-feed"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# Создайте KV и R2 по инструкции в README, затем вставьте ID KV ниже.
+[[kv_namespaces]]
+binding = "FEED"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "kohairr-telegram-media"
+
+[vars]
+TELEGRAM_CHANNEL_USERNAME = "kohair777"
+POST_LIMIT = "12"
+ALLOWED_ORIGIN = "*"
+
+# Секреты задаются только через `wrangler secret put`:
+# TELEGRAM_BOT_TOKEN
+# TELEGRAM_CHANNEL_ID
+# TELEGRAM_WEBHOOK_SECRET
+# ADMIN_SECRET

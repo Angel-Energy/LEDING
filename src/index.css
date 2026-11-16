@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+/* ============ CLAUDE-LIKE LIGHT THEME ============ */
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant", Georgia, serif;
+  --font-display: "Unbounded", "Manrope", sans-serif;
+
+  /* token names kept stable; values are now warm paper & ink */
+  --color-black: #f8f6f0; /* page base */
+  --color-void: #f2efe7; /* alternating sections */
+  --color-panel: #ffffff; /* cards */
+  --color-steel: #e6e1d4; /* strong borders */
+  --color-line: #e3ddcf; /* hairlines */
+
+  --color-ink: #211f1a; /* near-black warm ink */
+  --color-cream: #faf8f2; /* text placed on ink */
+
+  --color-silver: #232019; /* primary text */
+  --color-mist: #45413a; /* strong secondary */
+  --color-smoke: #79726a; /* muted body */
+  --color-ash: #a8a195; /* faint labels */
+
+  /* claude coral — единственный цветной акцент */
+  --color-accent: #d97757;
+  --color-accent-deep: #bd5d3f;
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-marquee-fast: marquee 26s linear infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+  body {
+    background: var(--color-black);
+    color: var(--color-silver);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  img,
+  video {
+    max-width: 100%;
+  }
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  a {
+    touch-action: manipulation;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  section[id] {
+    scroll-margin-top: 6rem;
+  }
+  ::selection {
+    background: var(--color-accent);
+    color: #ffffff;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-black);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-steel);
+    border-radius: 99px;
+    border: 2px solid var(--color-black);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-smoke);
+  }
+
+  /* уважение к reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Единая сетка: одинаковые поля и ширина контента во всех разделах. */
+  .page-shell {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+
+  .section-space {
+    padding-block: 5rem;
+  }
+
+  .gallery-track-shell {
+    padding-inline: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .page-shell {
+      padding-inline: 1.5rem;
+    }
+    .section-space {
+      padding-block: 6rem;
+    }
+    .gallery-track-shell {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .page-shell {
+      padding-inline: 2.5rem;
+    }
+    .section-space {
+      padding-block: 7.5rem;
+    }
+    .gallery-track-shell {
+      padding-inline: max(2.5rem, calc((100vw - 80rem) / 2 + 2.5rem));
+    }
+  }
+}
+
+/* ---------- utilities ---------- */
+
+@utility text-hollow {
+  -webkit-text-stroke: 1px rgb(35 32 26 / 0.3);
+  color: transparent;
+}
+
+@utility text-hollow-soft {
+  -webkit-text-stroke: 1px rgb(35 32 26 / 0.13);
+  color: transparent;
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* primary dark pill — как в интерфейсе Claude */
+@utility btn-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-cream);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  min-height: 3rem;
+  justify-content: center;
+  white-space: nowrap;
+  box-shadow: 0 14px 34px -14px rgb(33 31 26 / 0.45);
+  transition: all 0.3s ease;
+  &:hover {
+    background: #2e2a23;
+    transform: translateY(-2px);
+    box-shadow: 0 20px 44px -16px rgb(33 31 26 / 0.5);
+  }
+}
+
+@utility btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 999px;
+  border: 1px solid #d9d3c6;
+  color: var(--color-ink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  background: transparent;
+  min-height: 3rem;
+  justify-content: center;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  &:hover {
+    border-color: rgb(33 31 26 / 0.45);
+    background: #ffffff;
+  }
+}
+
+/* frosted paper card */
+@utility glass {
+  background: rgb(255 255 255 / 0.62);
+  border: 1px solid rgb(33 31 26 / 0.08);
+  backdrop-filter: blur(10px);
+}
+
+/* warm paper grain */
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  mix-blend-mode: multiply;
+}
+
+/* daylight glows with a hint of coral */
+.void-glow {
+  background:
+    radial-gradient(58rem 40rem at 76% 8%, rgb(217 119 87 / 0.09), transparent 60%),
+    radial-gradient(46rem 34rem at 6% 86%, rgb(255 255 255 / 0.75), transparent 65%),
+    radial-gradient(42rem 32rem at 48% 42%, rgb(255 255 255 / 0.45), transparent 72%);
+}
+
+.hairline {
+  background: linear-gradient(90deg, transparent, rgb(35 32 26 / 0.12) 22%, rgb(35 32 26 / 0.12) 78%, transparent);
+  height: 1px;
+}
