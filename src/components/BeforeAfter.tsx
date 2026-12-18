@@ -3,6 +3,7 @@ import { ChevronsLeftRight, MoveHorizontal } from "lucide-react";
 import { beforeAfterPairs, type BeforeAfterPair } from "../data/beforeAfter";
 import { Reveal } from "./Reveal";
 import { cn } from "../utils/cn";
+import { asset } from "../utils/asset";
 
 function CompareCard({ pair, index }: { pair: BeforeAfterPair; index: number }) {
   const [pos, setPos] = useState(50);
@@ -45,7 +46,7 @@ function CompareCard({ pair, index }: { pair: BeforeAfterPair; index: number }) 
         >
           {/* после — нижний слой */}
           <img
-            src={pair.after}
+            src={asset(pair.after)}
             alt={`После — ${pair.title}`}
             loading="lazy"
             decoding="async"
@@ -54,7 +55,7 @@ function CompareCard({ pair, index }: { pair: BeforeAfterPair; index: number }) 
           />
           {/* до — верхний слой, обрезанный ползунком */}
           <img
-            src={pair.before}
+            src={asset(pair.before)}
             alt={`До — ${pair.title}`}
             loading="lazy"
             decoding="async"

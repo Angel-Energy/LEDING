@@ -8,9 +8,16 @@ import { viteSingleFile } from "vite-plugin-singlefile";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
+// Базовый путь сайта. По умолчанию — подпапка GitHub Pages `/LEDING/`.
+// Для домена верхнего уровня можно задать переменную окружения VITE_BASE="/".
+const base = process.env.VITE_BASE || "/LEDING/";
+
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), tailwindcss(), viteSingleFile()],
+  base,
+  // vite-plugin-singlefile по умолчанию ставит base="./"; overrideConfig
+  // возвращает нужный base для GitHub Pages (/LEDING/).
+  plugins: [react(), tailwindcss(), viteSingleFile({ overrideConfig: { base } })],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),

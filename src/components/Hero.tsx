@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform, type Variants } from "framer-motion";
 import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react";
 import { links } from "../data/content";
+import { asset } from "../utils/asset";
 
 const container: Variants = {
   hidden: {},
@@ -27,7 +28,7 @@ export function Hero() {
   return (
     <section ref={ref} className="relative flex min-h-[100svh] items-center overflow-hidden bg-black">
       <img
-        src="/images/silk.jpg"
+        src={asset("/images/silk.jpg")}
         alt=""
         aria-hidden
         className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40 mix-blend-multiply"
@@ -89,7 +90,7 @@ export function Hero() {
               className="relative overflow-hidden rounded-t-full rounded-b-[28px] border border-line"
             >
               <img
-                src="/images/hero.jpg"
+                src={asset("/images/hero.jpg")}
                 alt="Глянцевый блонд — работа KOHAIRR Studio"
                 fetchPriority="high"
                 decoding="async"

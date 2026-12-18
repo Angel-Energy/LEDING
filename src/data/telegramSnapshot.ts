@@ -1,25 +1,55 @@
 // Этот файл сгенерирован скриптом scripts/fetch-telegram.mjs — не редактируйте вручную.
 // Источник: https://t.me/s/kohair777
-// Обновлено: 2026-11-16T12:50:06.519Z
+// Обновлено: 2026-12-18T15:17:04.631Z
 // Для обновления: npm run tg:fetch (или просто npm run build)
 
 import type { ChannelMeta, TelegramPost } from "../lib/telegram";
 
 export const telegramSnapshotMeta: ChannelMeta = {
   "name": "Мастер по волосам - Кондратьева Александра",
-  "avatar": "https://cdn4.telesco.pe/file/gYdMh6zap5JVXNvCwAo_gT40YCOxPlzQnvRI4x_QZ94axWBPYKQIA7oMNq0AeR76ISFMR9-m3j9R2jEM3KY_ZC7kUaMWMcMOxzmKQ4LM81sMhq_Cl4-fDDuJ4DZN0QUU9hHK_2_mN9gkV0yLsZTk9D4q2r3e1kbx4x0ujVr8PyLdyX2yu-ePyICiwA6xIIZ5_3W7jsoeEvnR1Na_h1AQpThT6Y9_QZNBYiJaQdGpBy2MkRXIjzVNCVGgO569aJBO78Ne3V9SHQPUs9AJWOsVY2bSxaA2VrbWGoKTyjKO8eDx-fmeQqcGt07LYqtmR_vtnE5ukoLrnR3_VTdSsEsLiA.jpg"
+  "avatar": "https://cdn4.telesco.pe/file/SbkzZYc53opCabCJOEyalrIaWE2SfvgieDYw9aIGVlzFiXFkjnURSIJ1JzE4ebBiZfvBV4ShZLNdTpBKtT-B-vKprvaYBGyvMycM9EtxjuMuixAAUmUpwQNSIVQZ1zYifkWq0VYQln4XiAtgFw4mDzXFzDjbW4_6LY3V8octVmfPSw3jBWxIR8Gx29VoGvf-A0g8DClyvx63NNIsj8XfbKS37b0S7FgZcZ14i0lkv1-a1OXtoMfrlMDlfruhH9jP7GY1qBlX21-ASO95mTZw7EC67kJpR54kzrDREagTfqxohkiOFq0kYEtOn8vzgwhr3tdNRVTMJuaNnFpSJ9GYtQ.jpg"
 };
 
 export const telegramSnapshot: TelegramPost[] = [
+  {
+    "id": "tg-367",
+    "text": "",
+    "date": "2026-12-12T08:44:57+00:00",
+    "link": "https://t.me/kohair777/367",
+    "images": [
+      "/tg/367-1.jpg"
+    ],
+    "views": "42"
+  },
+  {
+    "id": "tg-365",
+    "text": "Ну что, заряжаемся на декабрь ))\nЯ искренне хочу принять всех ,кто хочет встретить Новый год обновленными ,но очень прошу\nзаписаться заранее\nПотому что с каждым днём мест всё меньше\n\nОнлайн запись https://dikidi.ru/1884982",
+    "date": "2026-12-04T16:32:24+00:00",
+    "link": "https://t.me/kohair777/365",
+    "images": [
+      "/tg/365-1.jpg"
+    ],
+    "views": "66"
+  },
+  {
+    "id": "tg-361",
+    "text": "Итоги подведены ,поздравляю победителя 🫶🏻🥰",
+    "date": "2026-12-02T15:54:38+00:00",
+    "link": "https://t.me/kohair777/361",
+    "images": [
+      "/tg/361-1.jpg"
+    ],
+    "views": "61"
+  },
   {
     "id": "tg-358",
     "text": "ГРАФИК ДЕКАБРЬ 2026\n\nЗапись в ЛС @kondrata_99 или по ссылке онлайн запись : https://dikidi.ru/1884982",
     "date": "2026-11-10T06:53:35+00:00",
     "link": "https://t.me/kohair777/358",
     "images": [
-      "/tg/358-b99eb315ad68187c.jpg"
+      "/tg/358-1.jpg"
     ],
-    "views": "42"
+    "views": "134"
   },
   {
     "id": "tg-357",
@@ -28,9 +58,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "link": "https://t.me/kohair777/357",
     "images": [],
     "video": {
-      "src": "/tg/357-v-3fbb68552d6b0704.mp4"
+      "src": "/tg/357-v.mp4"
     },
-    "views": "99"
+    "views": "163"
   },
   {
     "id": "tg-356",
@@ -38,7 +68,7 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-11-01T18:13:15+00:00",
     "link": "https://t.me/kohair777/356",
     "images": [],
-    "views": "86"
+    "views": "129"
   },
   {
     "id": "tg-355",
@@ -46,9 +76,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-11-01T18:10:51+00:00",
     "link": "https://t.me/kohair777/355",
     "images": [
-      "/tg/355-0e3d633c7f282b9c.jpg"
+      "/tg/355-1.jpg"
     ],
-    "views": "97"
+    "views": "147"
   },
   {
     "id": "tg-353",
@@ -56,10 +86,10 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-10-20T04:57:18+00:00",
     "link": "https://t.me/kohair777/353",
     "images": [
-      "/tg/353-2c1c82efbfc60b40.jpg",
-      "/tg/353-e7675ff68779951c.jpg"
+      "/tg/353-1.jpg",
+      "/tg/353-2.jpg"
     ],
-    "views": "115"
+    "views": "147"
   },
   {
     "id": "tg-349",
@@ -67,13 +97,13 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-10-08T09:01:10+00:00",
     "link": "https://t.me/kohair777/349",
     "images": [
-      "/tg/349-c5dac07979149c54.jpg",
-      "/tg/349-c0922bc43cd677f0.jpg"
+      "/tg/349-1.jpg",
+      "/tg/349-2.jpg"
     ],
     "video": {
-      "src": "/tg/349-v-cdfbb9f075ef63fa.mp4"
+      "src": "/tg/349-v.mp4"
     },
-    "views": "106"
+    "views": "128"
   },
   {
     "id": "tg-348",
@@ -82,9 +112,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "link": "https://t.me/kohair777/348",
     "images": [],
     "video": {
-      "src": "/tg/348-v-11b389ba3e95dec6.mp4"
+      "src": "/tg/348-v.mp4"
     },
-    "views": "121"
+    "views": "138"
   },
   {
     "id": "tg-347",
@@ -92,9 +122,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-10-02T15:27:36+00:00",
     "link": "https://t.me/kohair777/347",
     "images": [
-      "/tg/347-a528925c7958600e.jpg"
+      "/tg/347-1.jpg"
     ],
-    "views": "91"
+    "views": "105"
   },
   {
     "id": "tg-338",
@@ -102,12 +132,12 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-21T20:19:06+00:00",
     "link": "https://t.me/kohair777/338",
     "images": [
-      "/tg/338-a0fc0ff46cb6bb97.jpg",
-      "/tg/338-1a4ac99007161f9a.jpg",
-      "/tg/338-2e5f5ab2e405e992.jpg",
-      "/tg/338-b6c1b27139232005.jpg"
+      "/tg/338-1.jpg",
+      "/tg/338-2.jpg",
+      "/tg/338-3.jpg",
+      "/tg/338-4.jpg"
     ],
-    "views": "118"
+    "views": "126"
   },
   {
     "id": "tg-336",
@@ -115,12 +145,12 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-20T13:59:42+00:00",
     "link": "https://t.me/kohair777/336",
     "images": [
-      "/tg/336-571615a07c175872.jpg"
+      "/tg/336-1.jpg"
     ],
     "video": {
-      "src": "/tg/336-v-27334d3e2586ae93.mp4"
+      "src": "/tg/336-v.mp4"
     },
-    "views": "107"
+    "views": "114"
   },
   {
     "id": "tg-334",
@@ -128,7 +158,7 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-19T09:48:56+00:00",
     "link": "https://t.me/kohair777/334",
     "images": [],
-    "views": "94"
+    "views": "101"
   },
   {
     "id": "tg-333",
@@ -136,7 +166,7 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-17T14:18:46+00:00",
     "link": "https://t.me/kohair777/333",
     "images": [],
-    "views": "94"
+    "views": "101"
   },
   {
     "id": "tg-332",
@@ -144,9 +174,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-16T10:56:28+00:00",
     "link": "https://t.me/kohair777/332",
     "images": [
-      "/tg/332-ab33fa00c47f4c4b.jpg"
+      "/tg/332-1.jpg"
     ],
-    "views": "99"
+    "views": "107"
   },
   {
     "id": "tg-331",
@@ -155,9 +185,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "link": "https://t.me/kohair777/331",
     "images": [],
     "video": {
-      "src": "/tg/331-v-c52f8df9b2425033.mp4"
+      "src": "/tg/331-v.mp4"
     },
-    "views": "114"
+    "views": "122"
   },
   {
     "id": "tg-330",
@@ -166,9 +196,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "link": "https://t.me/kohair777/330",
     "images": [],
     "video": {
-      "src": "/tg/330-v-dabb50ecfc3370af.mp4"
+      "src": "/tg/330-v.mp4"
     },
-    "views": "98"
+    "views": "106"
   },
   {
     "id": "tg-329",
@@ -176,9 +206,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-09T15:26:11+00:00",
     "link": "https://t.me/kohair777/329",
     "images": [
-      "/tg/329-19839adbbfdf3583.jpg"
+      "/tg/329-1.jpg"
     ],
-    "views": "85"
+    "views": "93"
   },
   {
     "id": "tg-328",
@@ -186,9 +216,9 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-09T08:26:49+00:00",
     "link": "https://t.me/kohair777/328",
     "images": [
-      "/tg/328-cff61740b194a4d7.jpg"
+      "/tg/328-1.jpg"
     ],
-    "views": "78"
+    "views": "85"
   },
   {
     "id": "tg-326",
@@ -196,48 +226,11 @@ export const telegramSnapshot: TelegramPost[] = [
     "date": "2026-09-01T07:59:46+00:00",
     "link": "https://t.me/kohair777/326",
     "images": [
-      "/tg/326-669ada8667a774ac.jpg"
+      "/tg/326-1.jpg"
     ],
-    "views": "135"
-  },
-  {
-    "id": "tg-325",
-    "text": "Получить консультацию или записаться можно в ЛС : @kondrata_99",
-    "date": "2026-08-22T17:57:07+00:00",
-    "link": "https://t.me/kohair777/325",
-    "images": [],
     "views": "140"
-  },
-  {
-    "id": "tg-324",
-    "text": "Самостоятельная онлайн запись по ссылке: https://dikidi.ru/1884982",
-    "date": "2026-08-22T17:55:04+00:00",
-    "link": "https://t.me/kohair777/324",
-    "images": [],
-    "views": "138"
-  },
-  {
-    "id": "tg-320",
-    "text": "Стоимость данной процедуры: 4-6 тыс .\n\nВ зависимости от исходника(уточняйте в ЛС)\n\nДо 15 августа есть ещё пару мест на объём по цене МОДЕЛИ (2000₽)",
-    "date": "2026-08-13T16:47:32+00:00",
-    "link": "https://t.me/kohair777/320",
-    "images": [],
-    "views": "145"
-  },
-  {
-    "id": "tg-316",
-    "text": "ПРИКОРНЕВОЙ ОБЪЕМ ВОЛЮМАКС\nв технике Флисинг — это салонная процедура для создания долговременного прикорневого объёма. Её суть в том, что мастер делает плотный начёс у корней ,а затем обрабатывает эту зону специальным фиксирующим составом . В результате получается мягкий, естественный объём без заломов и эффекта гофре.\n\nДанная процедура держится 2-3 месяца и в 95% случаем славно с растает и не требует снятия\n\nИдеальное решение ,если устали каждое утро мучаться с тысячью флаконами средств для объёма или носить «прилизанный» волосы .\n\nПриятный бонус данной процедуры :\nголова меньше визуально загрязняется!и если девочки до объёма мыли голову каждый день из-за «жирных» Корней ,то сейчас раз в 2-3 дня )\n\nЗапись на процедуру в ЛС : @kondrata_99",
-    "date": "2026-08-13T16:43:53+00:00",
-    "link": "https://t.me/kohair777/316",
-    "images": [
-      "/tg/316-898916c2322257fb.jpg",
-      "/tg/316-6231def16978fcf0.jpg",
-      "/tg/316-6971107e99d9937e.jpg",
-      "/tg/316-0e302360cd4adc5c.jpg"
-    ],
-    "views": "135"
   }
 ];
 
 /** Указатель для догрузки более старых постов в рантайме */
-export const telegramSnapshotBefore = "316";
+export const telegramSnapshotBefore = "326";

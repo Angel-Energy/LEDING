@@ -1,5 +1,6 @@
 import { links } from "./content";
 import type { TelegramPost } from "../lib/telegram";
+import { asset } from "../utils/asset";
 
 export type { TelegramPost };
 
@@ -16,7 +17,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "❄️ Декабрь — время для тёплых оттенков.\n\nЕсли долго холодный блонд — пришла пора карамели, кофе латте или карамельного шатуша. Волосы будут выглядеть дороже, а настроение — теплее.\n\nЗапись в личные сообщения @kondrata_99",
     date: new Date(Date.now() - 1 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/hero.jpg"],
+    images: [asset("/images/hero.jpg")],
     views: "142",
   },
   {
@@ -24,7 +25,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Выход из чёрного за 4 визита:\n\n1️⃣ Диагностика и тест-прядь\n2️⃣ Осветление до 8-9 уровня\n3️⃣ Тонирование в тёплый беж\n4️⃣ Коррекция + уход дома\n\nРезультат: длинные, живые, без «резинки» у корней. Фото до/после — в следующем посте.",
     date: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-creative.jpg"],
+    images: [asset("/images/work-creative.jpg")],
     views: "203",
   },
   {
@@ -32,7 +33,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Почему Air Touch держится 3–4 месяца?\n\nПотому что мы работаем только с верхним слоем волос. Корни остаются натуральными, а отрастание происходит незаметно. Коррекция раз в квартал — не каждый месяц, как в тотал блонде.\n\nЭкономия времени и денег — это важно, не так ли?",
     date: new Date(Date.now() - 10 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-airtouch.jpg"],
+    images: [asset("/images/work-airtouch.jpg")],
     views: "178",
   },
   {
@@ -40,7 +41,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Контуринг седины — это не маскировка, а работа с формой.\n\nМы не перебиваем седину резким цветом, а создаём градиент: тёмные корни → переход → светлая длина. Седина вписывается в рисунок, а не бросается в глаза.\n\nИдеально для тех, кто не хочет ежемесячных визитов.",
     date: new Date(Date.now() - 18 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-blond.jpg"],
+    images: [asset("/images/work-blond.jpg")],
     views: "156",
   },
   {
@@ -48,7 +49,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Прикорневой объём Волюмакс — флисинг-техника, которая держится 2–3 месяца.\n\nБез гофре, без утюжка, без утренних мучений. Мягкий естественный подъём у корней, который не ломает волосы.\n\nЗапись в ЛС — @kondrata_99",
     date: new Date(Date.now() - 26 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-layers.jpg"],
+    images: [asset("/images/work-layers.jpg")],
     views: "134",
   },
   {
@@ -56,7 +57,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Блонд — не цвет, а состояние.\n\nРовный корень без полос, длинная живая длина, зеркальный блеск. Это результат грамотного графика коррекции + домашнего ухода.\n\nНе экономьте на масках и маслах — волосы скажут спасибо.",
     date: new Date(Date.now() - 32 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-toning.jpg"],
+    images: [asset("/images/work-toning.jpg")],
     views: "189",
   },
   {
@@ -64,7 +65,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Шатуш на средние волосы — классика, которая не выходит из моды.\n\nМягкая растяжка от середины длины, без чётких границ. Отрастает плавно, выглядит дорого. Идеально для тех, кто хочет перемен, но не хочет каждый месяц сидеть в кресле.\n\nДоступные даты — в Direct.",
     date: new Date(Date.now() - 40 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-airtouch.jpg"],
+    images: [asset("/images/work-airtouch.jpg")],
     views: "167",
   },
   {
@@ -72,7 +73,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Тонирование после осветления — не этап, а необходимость.\n\nБез тонирования волосы будут жёлтыми. С тонированием — благородным пепельным, бежевым, жемчужным или карамельным.\n\nПодбираю оттенок под ваш тип внешности на консультации.",
     date: new Date(Date.now() - 47 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-creative.jpg"],
+    images: [asset("/images/work-creative.jpg")],
     views: "145",
   },
   {
@@ -80,7 +81,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Стрижка + окрашивание = два в одном.\n\nНе обязательно приходить отдельно. Стрижка в слоях после окрашивания раскрывает цвет иначе — объём появляется, длина «оживает». Поэтому всегда рекомендую стричь после тонирования.\n\nЗапись через Telegram — @kondrata_99",
     date: new Date(Date.now() - 53 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-layers.jpg"],
+    images: [asset("/images/work-layers.jpg")],
     views: "121",
   },
   {
@@ -88,7 +89,7 @@ export const telegramFallbackPosts: TelegramPost[] = [
     text: "Сложное окрашивание — это не только про цвет. Это про задачу.\n\nХочешь, чтобы отрастало незаметно? → Air Touch или шатуш.\nХочешь максимальный блонд? → Тотал с ежемесячной коррекцией.\nХочешь смену имиджа? → Контуринг или креатив.\n\nПиши — подберу вариант под тебя.",
     date: new Date(Date.now() - 60 * 24 * 60 * 60 * 1000).toISOString(),
     link: links.channel,
-    images: ["/images/work-blond.jpg"],
+    images: [asset("/images/work-blond.jpg")],
     views: "210",
   },
 ];

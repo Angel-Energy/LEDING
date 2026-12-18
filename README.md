@@ -13,11 +13,13 @@
 
 ```
 ├── index.html                  # входная страница, SEO-мета, подключение шрифтов
-├── vite.config.ts              # алиас @ → src, singlefile-сборка,
-│                               #   dev-прокси /tg-proxy → t.me (только npm run dev)
+├── vite.config.ts              # алиас @ → src, base '/LEDING/' для GitHub Pages,
+│                               #   singlefile-сборка, dev-прокси /tg-proxy → t.me
 ├── tsconfig.json               # strict TS
 ├── package.json
 ├── .env.example                # VITE_TG_PROXY_URL — URL воркера (опционально)
+├── .github/workflows/deploy.yml# сборка и деплой на GitHub Pages + автообновление
+│                               #   постов по расписанию (каждые 3 часа)
 │
 ├── public/
 │   ├── images/                 # ВСЕ изображения сайта (не инлайнятся в HTML!)
@@ -54,7 +56,9 @@
 │   │   ├── telegram.ts         # загрузка ленты: снапшот → live → fallback,
 │   │   │                       #   парсер HTML t.me, кэш в sessionStorage
 │   │   └── proxyConfig.ts      # VITE_TG_PROXY_URL / localStorage tg-proxy-url
-│   ├── utils/cn.ts             # clsx + tailwind-merge
+│   ├── utils/
+│   │   ├── cn.ts               # clsx + tailwind-merge
+│   │   └── asset.ts            # добавляет base сайта к путям из public/
 │   └── components/             # секции лендинга (по одному файлу на секцию)
 │       ├── Nav.tsx             # шапка: логотип, меню, мобильное меню, scrollspy
 │       ├── Hero.tsx            # первый экран
@@ -110,6 +114,21 @@ npm run tg:fetch   # только обновить снапшот, без сбо
 3. Если live недоступен — показывается снапшот; если пуст и он —
    `telegramFallback.ts`.
 
+## Публикация на GitHub Pages
+
+Сайт автоматически публикуется по адресу:
+**https://angel-energy.github.io/LEDING/**
+
+- `vite.config.ts` задаёт `base: '/LEDING/'` (можно переопределить через
+  переменную окружения `VITE_BASE`, например `VITE_BASE=/` для своего домена).
+- Пути к локальным файлам из `public/` оборачиваются в `asset()` из
+  `src/utils/asset.ts`, чтобы картинки и видео работали в подпапке `/LEDING/`.
+- Workflow `.github/workflows/deploy.yml` при каждом push в `main`, по кнопке
+  и по расписанию (каждые 3 часа) запускает `npm run build` (вместе с
+  `prebuild`-обновлением ленты Telegram) и выкладывает `dist/` на Pages.
+- В настройках репозитория: **Settings → Pages → Build and deployment →
+  Source: GitHub Actions**.
+
 ## Подключение live-ленты Telegram (опционально)
 
 1. Задеплоить `worker/` — инструкция в `worker/README.md`.
@@ -125,7 +144,5 @@ npm run tg:fetch   # только обновить снапшот, без сбо
 - **`public/` не инлайнится** в singlefile-сборку — при деплое
   нужна вся папка `public/` (включая `public/tg/`) рядом с HTML.
 - **`beforeAfterPairs` пуст** — секция «До/После» скрыта до добавления пар.
-- **`telegram-worker/`** — устаревший KV/R2-вариант, не используется
-  (актуальный прокси — `worker/`). Можно удалить.
 - **Тема светлая** («paper & ink», коралловый акцент `#d97757`), несмотря на
   имена токенов `black`/`silver` — это осознанный ре-скин тёмной темы.

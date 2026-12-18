@@ -5,6 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import { education, experience, links } from "../data/content";
 import { Reveal } from "./Reveal";
 import { cn } from "../utils/cn";
+import { asset } from "../utils/asset";
 
 const chips = [
   "индивидуальные цветовые решения",
@@ -29,7 +30,7 @@ export function About() {
                 <div className="absolute -inset-3 -translate-x-4 translate-y-4 rounded-[34px] border border-line" />
                 <div className="relative overflow-hidden rounded-[28px] border border-line">
                   <img
-                    src="/images/alexandra.jpg"
+                    src={asset("/images/alexandra.jpg")}
                     alt="Александра Кондратьева — основатель KOHAIRR Studio"
                     loading="lazy"
                     decoding="async"

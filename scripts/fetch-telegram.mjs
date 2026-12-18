@@ -7,9 +7,8 @@
  * Встроен в сборку через npm-скрипт prebuild.
  */
 
-import { mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, readFileSync, readdirSync, unlinkSync } from "node:fs";
 import { writeFile } from "node:fs/promises";
-import { createHash } from "node:crypto";
 import path from "node:path";
 import { parse as parseHtml } from "node-html-parser";
 
@@ -197,12 +196,17 @@ async function fetchFeed(pages) {
 
 /* ---------------- скачивание медиа ---------------- */
 
-async function download(url, dir, base, kind) {
-  const ext = kind === "video" ? ".mp4" : "";
-  const key = createHash("sha1").update(url).digest("hex").slice(0, 16);
-  const name = `${base}-${key}`;
-  const target = path.join(dir, name + ext);
-  if (existsSync(target)) return { file: `/tg/${name}${ext}`, bytes: 0, cached: true };
+const IMAGE_EXTS = [".jpg", ".png", ".webp", ".gif"];
+
+async function download(url, dir, baseName, kind) {
+  // Имя файла стабильное (привязано к посту и месту медиа, а не к
+  // подписанной CDN-ссылке Telegram, которая меняется при каждом запросе).
+  const exts = kind === "video" ? [".mp4"] : IMAGE_EXTS;
+  for (const ext of exts) {
+    if (existsSync(path.join(dir, baseName + ext))) {
+      return { file: `/tg/${baseName}${ext}`, bytes: 0, cached: true };
+    }
+  }
 
   const res = await fetch(url, {
     headers: { "User-Agent": UA },
@@ -219,8 +223,16 @@ async function download(url, dir, base, kind) {
 
   const buf = Buffer.from(await res.arrayBuffer());
   const finalExt =
-    ext || (type.includes("png") ? ".png" : type.includes("webp") ? ".webp" : type.includes("gif") ? ".gif" : ".jpg");
-  const finalName = name + finalExt;
+    kind === "video"
+      ? ".mp4"
+      : type.includes("png")
+        ? ".png"
+        : type.includes("webp")
+          ? ".webp"
+          : type.includes("gif")
+            ? ".gif"
+            : ".jpg";
+  const finalName = baseName + finalExt;
 
   await writeFile(path.join(dir, finalName), buf);
   return { file: `/tg/${finalName}`, bytes: buf.length, cached: false };
@@ -234,9 +246,9 @@ async function downloadMedia(posts, dir) {
   for (const post of posts) {
     const base = post.postId;
 
-    for (const url of post.images) {
+    for (const [index, url] of post.images.entries()) {
       try {
-        const r = await download(url, dir, base, "image");
+        const r = await download(url, dir, `${base}-${index + 1}`, "image");
         post.localImages.push(r.file);
         if (!r.cached) {
           downloaded++;
@@ -267,6 +279,27 @@ async function downloadMedia(posts, dir) {
   }
 
   log(`медиа: скачано ${downloaded} файлов (${(bytes / 1048576).toFixed(1)} МБ), пропущено ${skipped}`);
+}
+
+/** Удаляет из public/tg файлы, на которые больше не ссылается снапшот. */
+function cleanupMedia(dir, posts) {
+  const keep = new Set();
+  for (const post of posts) {
+    post.localImages.forEach((file) => keep.add(path.basename(file)));
+    if (post.localPoster) keep.add(path.basename(post.localPoster));
+    if (post.localVideo) keep.add(path.basename(post.localVideo));
+  }
+
+  let removed = 0;
+  if (existsSync(dir)) {
+    for (const name of readdirSync(dir)) {
+      if (!keep.has(name)) {
+        unlinkSync(path.join(dir, name));
+        removed++;
+      }
+    }
+  }
+  if (removed > 0) log(`медиа: удалено устаревших файлов — ${removed}`);
 }
 
 /* ---------------- генерация модуля ---------------- */
@@ -331,6 +364,7 @@ async function main() {
   for (const p of posts) p.localImages = [];
 
   await downloadMedia(posts, MEDIA_DIR);
+  cleanupMedia(MEDIA_DIR, posts);
 
   writeFileSync(OUT_FILE, toModule({ posts, meta, before }), "utf8");
   const sizeMb = (Buffer.byteLength(readOut()) / 1048576).toFixed(2);

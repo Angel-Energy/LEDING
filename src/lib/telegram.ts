@@ -14,6 +14,7 @@
 import { getProxyBaseUrl } from "./proxyConfig";
 import { telegramSnapshot, telegramSnapshotBefore, telegramSnapshotMeta } from "../data/telegramSnapshot";
 import { telegramFallbackPosts } from "../data/telegramFallback";
+import { asset } from "../utils/asset";
 
 export interface TelegramVideo {
   src: string;
@@ -47,11 +48,29 @@ const TG_PREVIEW = `https://t.me/s/${CHANNEL}`;
 const FETCH_TIMEOUT = 10000;
 const PAGE_SIZE = 20;
 
+/** Локальные пути из public/ (например `/tg/...`) → с учётом base сайта. */
+function withBasePost(post: TelegramPost): TelegramPost {
+  return {
+    ...post,
+    images: post.images.map(asset),
+    video: post.video
+      ? {
+          ...post.video,
+          src: asset(post.video.src),
+          poster: post.video.poster ? asset(post.video.poster) : undefined,
+        }
+      : undefined,
+  };
+}
+
 /** Базовая лента — то, что видно всегда, даже без сети */
 export const snapshotFeed: FeedPage = {
-  posts: telegramSnapshot.length > 0 ? telegramSnapshot : telegramFallbackPosts,
+  posts: (telegramSnapshot.length > 0 ? telegramSnapshot : telegramFallbackPosts).map(withBasePost),
   before: telegramSnapshotBefore,
-  meta: telegramSnapshotMeta,
+  meta: {
+    ...telegramSnapshotMeta,
+    avatar: telegramSnapshotMeta.avatar ? asset(telegramSnapshotMeta.avatar) : undefined,
+  },
 };
 
 /* ---------- источники-обёртки ---------- */
@@ -202,7 +221,19 @@ export async function loadFeedPage(before?: string): Promise<LoadResult> {
   for (const wrap of sources) {
     try {
       const page = parseTelegramHtml(await fetchWithTimeout(wrap(url)));
-      if (page.posts.length > 0) return { page, live: true };
+      if (page.posts.length > 0) {
+        return {
+          page: {
+            ...page,
+            posts: page.posts.map(withBasePost),
+            meta: {
+              ...page.meta,
+              avatar: page.meta.avatar ? asset(page.meta.avatar) : undefined,
+            },
+          },
+          live: true,
+        };
+      }
     } catch {
       /* следующий источник */
     }

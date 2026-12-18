@@ -1,3 +1,5 @@
+import { asset } from "../utils/asset";
+
 export const links = {
   telegram: "https://t.me/kondrata_99",
   channel: "https://t.me/kohair777",
@@ -11,7 +13,7 @@ export const links = {
 export const channelInfo = {
   name: "Мастер по волосам - Кондратьева Александра",
   handle: "@kohair777",
-  avatar: "/images/alexandra.jpg",
+  avatar: asset("/images/alexandra.jpg"),
 };
 
 export const navItems = [
@@ -53,7 +55,7 @@ export const services: Service[] = [
     task: "Задача: перемены без ежемесячной коррекции",
     desc: "Air Touch, шатуш, балаяж, мелирование — мягкая растяжка цвета без резких границ. Отрастает незаметно, выглядит «дорого» 24/7.",
     price: "от 10 000 ₽",
-    img: "/images/work-airtouch.jpg",
+    img: asset("/images/work-airtouch.jpg"),
     featured: true,
   },
   {
@@ -62,7 +64,7 @@ export const services: Service[] = [
     task: "Задача: ухоженный «дорогой» вид каждый день",
     desc: "«Один тон — новая роскошь». Зеркальный блеск, плотный благородный цвет без рыжины и желтизны.",
     price: "от 4 000 ₽",
-    img: "/images/work-toning.jpg",
+    img: asset("/images/work-toning.jpg"),
   },
   {
     num: "03",
@@ -70,7 +72,7 @@ export const services: Service[] = [
     task: "Задача: ровный блонд по длине без «полос»",
     desc: "Осветление + тонирование по грамотному графику: ровный корень без полос и длинные живые волосы.",
     price: "от 7 000 ₽",
-    img: "/images/work-blond.jpg",
+    img: asset("/images/work-blond.jpg"),
   },
   {
     num: "04",
@@ -78,7 +80,7 @@ export const services: Service[] = [
     task: "Задача: объём и форма без утренних мучений",
     desc: "Женские, мужские и детские. Стрижка в слоях — объём и движение без сложной укладки.",
     price: "от 1 000 ₽",
-    img: "/images/work-layers.jpg",
+    img: asset("/images/work-layers.jpg"),
   },
   {
     num: "05",
@@ -86,7 +88,7 @@ export const services: Service[] = [
     task: "Задача: вернуть блеск и плотность волосам",
     desc: "Профессиональная диагностика волос и подбор ухода: плотность, блеск и послушность между окрашиваниями.",
     price: "индивидуально",
-    img: "/images/silk.jpg",
+    img: asset("/images/silk.jpg"),
   },
   {
     num: "06",
@@ -94,7 +96,7 @@ export const services: Service[] = [
     task: "Задача: объём у корней без гофре и фена",
     desc: "Флисинг-техника: мягкий естественный объём у корней на 2–3 месяца. Без заломов и эффекта гофре.",
     price: "запись в ЛС",
-    img: "/images/hero.jpg",
+    img: asset("/images/hero.jpg"),
   },
 ];
 
@@ -195,31 +197,31 @@ export interface Work {
 
 export const works: Work[] = [
   {
-    img: "/images/work-airtouch.jpg",
+    img: asset("/images/work-airtouch.jpg"),
     tag: "Air Touch",
     title: "Мягкая растяжка цвета",
     desc: "Никаких резких границ — живой блеск и визуальный объём.",
   },
   {
-    img: "/images/work-blond.jpg",
+    img: asset("/images/work-blond.jpg"),
     tag: "Тотал блонд",
     title: "Ровный корень без полос",
     desc: "Грамотный график коррекции + домашний уход = длинный живой блонд.",
   },
   {
-    img: "/images/work-layers.jpg",
+    img: asset("/images/work-layers.jpg"),
     tag: "Стрижка в слоях",
     title: "Объём без усилий",
     desc: "Слои приподнимают волосы у корней даже без укладки.",
   },
   {
-    img: "/images/work-toning.jpg",
+    img: asset("/images/work-toning.jpg"),
     tag: "Тонирование",
     title: "Один тон — новая роскошь",
     desc: "Закрытая кутикула, зеркальный блеск, плотный цвет.",
   },
   {
-    img: "/images/work-creative.jpg",
+    img: asset("/images/work-creative.jpg"),
     tag: "Креатив",
     title: "Сине-фиолетовая фантазия",
     desc: "Air Touch + стойкое тонирование по запросу «чтобы не смылось».",

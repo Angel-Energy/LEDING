@@ -3,6 +3,7 @@ import { ArrowUpRight, CalendarCheck, MapPin, MessageCircle, Send, Sparkles } fr
 import { address, links } from "../data/content";
 import { InstagramIcon } from "./icons";
 import { Reveal } from "./Reveal";
+import { asset } from "../utils/asset";
 
 const steps = [
   {
@@ -18,7 +19,7 @@ const steps = [
   {
     num: "03",
     title: "Запишем на удобное время",
-    text: "Студия в центре — пять минут от метро. Подготовка минимальна, всё остальное — моя работа.",
+    text: "Студия в центре — пять минут от метро. Чистые сухие волосы, остальное — моя работа.",
   },
 ];
 
@@ -74,7 +75,7 @@ export function CTA() {
   return (
     <section className="relative overflow-hidden border-t border-line bg-black">
       <img
-        src="/images/silk.jpg"
+        src={asset("/images/silk.jpg")}
         alt=""
         aria-hidden
         className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-30 mix-blend-multiply"
@@ -217,6 +218,8 @@ export function CTA() {
           </span>
           <span className="hidden h-1 w-1 rounded-full bg-ash sm:block" />
           <span className="text-[12px] font-semibold text-mist">{address.metro}</span>
+          <span className="hidden h-1 w-1 rounded-full bg-ash sm:block" />
+          <span className="text-[12px] italic text-ash">приходите на чистые сухие волосы</span>
         </Reveal>
 
         {/* Интерактивная карта Яндекса */}
