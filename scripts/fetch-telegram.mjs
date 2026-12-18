@@ -27,7 +27,10 @@ const argNum = (name, dflt) => {
   return i >= 0 && args[i + 1] ? Number(args[i + 1]) : dflt;
 };
 
-const PAGES = argNum("--pages", 2); // 2 страницы ≈ 20 постов
+// По умолчанию тянем ВЕСЬ канал: скрипт идёт по страницам, пока есть
+// курсор `before` (см. fetchFeed). Запас страниц большой — остановка
+// происходит по исчерпанию архива, а не по этому числу.
+const PAGES = argNum("--pages", 100);
 const MAX_VIDEO_MB = argNum("--max-video-mb", 12);
 const CHECK_ONLY = args.includes("--check");
 /** Сколько медиа скачивать на пост (альбомы бывают по 10 фото) */

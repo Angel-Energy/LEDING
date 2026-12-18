@@ -14,7 +14,9 @@ import {
 import { Reveal } from "./Reveal";
 
 const FRESH_COUNT = 3;
-const OLDER_BATCH = 3;
+// Архив раскрывается порциями: при полном снапшоте канала (100+ постов)
+// мелкими порциями листать долго, поэтому показываем по 12 за раз.
+const OLDER_BATCH = 12;
 
 export function TelegramFeed() {
   const [posts, setPosts] = useState<TelegramPost[]>([]);
