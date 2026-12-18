@@ -162,7 +162,12 @@ export function parseTelegramHtml(html: string): FeedPage {
     const text = readText(node);
     const images = extractImages(node);
     const video = extractVideo(node);
-    if (!text && images.length === 0 && !video) return;
+    // Посты с медиа, которые веб-превью Telegram не рендерит (сторис,
+    // видео-сообщения и т.п.): показываем карточку-заглушку со ссылкой.
+    const notSupported =
+      node.classList.contains("text_not_supported_wrap") ||
+      !!node.querySelector(".message_media_not_supported");
+    if (!text && images.length === 0 && !video && !notSupported) return;
 
     const existing = byId.get(postId);
     if (existing) {
@@ -175,7 +180,7 @@ export function parseTelegramHtml(html: string): FeedPage {
 
     byId.set(postId, {
       id: `tg-${postId}`,
-      text,
+      text: text || (notSupported ? "Публикация доступна только в Telegram" : ""),
       date: node.querySelector("time[datetime]")?.getAttribute("datetime") || "",
       link: `https://t.me/${CHANNEL}/${postId}`,
       images,

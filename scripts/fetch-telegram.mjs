@@ -124,7 +124,13 @@ function parsePage(html) {
     const duration = node.querySelector(".tgme_widget_message_video_duration")?.text.trim() || "";
 
     const text = readText(node);
-    if (!text && images.length === 0 && !videoSrc) continue;
+    // Посты с медиа, которые веб-превью Telegram не рендерит (сторис,
+    // видео-сообщения и т.п.): контента нет, но пост существует —
+    // показываем карточку-заглушку со ссылкой на оригинал.
+    const notSupported =
+      node.classList.contains("text_not_supported_wrap") ||
+      !!node.querySelector(".message_media_not_supported");
+    if (!text && images.length === 0 && !videoSrc && !notSupported) continue;
 
     const existing = posts.find((p) => p.postId === postId);
     if (existing) {
@@ -144,7 +150,7 @@ function parsePage(html) {
 
     posts.push({
       postId,
-      text,
+      text: text || (notSupported ? "Публикация доступна только в Telegram" : ""),
       date: node.querySelector("time[datetime]")?.getAttribute("datetime") || "",
       link: `https://t.me/${CHANNEL}/${postId}`,
       images: images.slice(0, MAX_MEDIA_PER_POST),

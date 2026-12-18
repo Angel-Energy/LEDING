@@ -1,6 +1,6 @@
 // Этот файл сгенерирован скриптом scripts/fetch-telegram.mjs — не редактируйте вручную.
 // Источник: https://t.me/s/kohair777
-// Обновлено: 2026-12-18T16:13:42.436Z
+// Обновлено: 2026-12-18T16:31:51.204Z
 // Для обновления: npm run tg:fetch (или просто npm run build)
 
 import type { ChannelMeta, TelegramPost } from "../lib/telegram";
@@ -12,8 +12,24 @@ export const telegramSnapshotMeta: ChannelMeta = {
 
 export const telegramSnapshot: TelegramPost[] = [
   {
+    "id": "tg-369",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-12-12T08:45:31+00:00",
+    "link": "https://t.me/kohair777/369",
+    "images": [],
+    "views": "48"
+  },
+  {
+    "id": "tg-368",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-12-12T08:45:19+00:00",
+    "link": "https://t.me/kohair777/368",
+    "images": [],
+    "views": "48"
+  },
+  {
     "id": "tg-367",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-12-12T08:44:57+00:00",
     "link": "https://t.me/kohair777/367",
     "images": [
@@ -30,6 +46,22 @@ export const telegramSnapshot: TelegramPost[] = [
       "/tg/365-1.jpg"
     ],
     "views": "66"
+  },
+  {
+    "id": "tg-364",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-12-04T16:28:25+00:00",
+    "link": "https://t.me/kohair777/364",
+    "images": [],
+    "views": "53"
+  },
+  {
+    "id": "tg-363",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-12-03T13:00:20+00:00",
+    "link": "https://t.me/kohair777/363",
+    "images": [],
+    "views": "59"
   },
   {
     "id": "tg-361",
@@ -90,6 +122,14 @@ export const telegramSnapshot: TelegramPost[] = [
       "/tg/353-2.jpg"
     ],
     "views": "147"
+  },
+  {
+    "id": "tg-352",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-10-08T15:12:09+00:00",
+    "link": "https://t.me/kohair777/352",
+    "images": [],
+    "views": "174"
   },
   {
     "id": "tg-349",
@@ -161,6 +201,14 @@ export const telegramSnapshot: TelegramPost[] = [
     "views": "101"
   },
   {
+    "id": "tg-335",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-09-19T09:48:56+00:00",
+    "link": "https://t.me/kohair777/335",
+    "images": [],
+    "views": "107"
+  },
+  {
     "id": "tg-333",
     "text": "Что добавить ?",
     "date": "2026-09-17T14:18:46+00:00",
@@ -212,13 +260,21 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-328",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-09-09T08:26:49+00:00",
     "link": "https://t.me/kohair777/328",
     "images": [
       "/tg/328-1.jpg"
     ],
     "views": "85"
+  },
+  {
+    "id": "tg-327",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-09-06T17:21:58+00:00",
+    "link": "https://t.me/kohair777/327",
+    "images": [],
+    "views": "108"
   },
   {
     "id": "tg-326",
@@ -245,6 +301,30 @@ export const telegramSnapshot: TelegramPost[] = [
     "link": "https://t.me/kohair777/324",
     "images": [],
     "views": "142"
+  },
+  {
+    "id": "tg-323",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-08-22T17:51:22+00:00",
+    "link": "https://t.me/kohair777/323",
+    "images": [],
+    "views": "127"
+  },
+  {
+    "id": "tg-322",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-08-22T17:51:15+00:00",
+    "link": "https://t.me/kohair777/322",
+    "images": [],
+    "views": "113"
+  },
+  {
+    "id": "tg-321",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-08-22T04:21:46+00:00",
+    "link": "https://t.me/kohair777/321",
+    "images": [],
+    "views": "111"
   },
   {
     "id": "tg-320",
@@ -327,6 +407,14 @@ export const telegramSnapshot: TelegramPost[] = [
     "views": "126"
   },
   {
+    "id": "tg-302",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-07-25T05:49:27+00:00",
+    "link": "https://t.me/kohair777/302",
+    "images": [],
+    "views": "140"
+  },
+  {
     "id": "tg-301",
     "text": "Укладку сделала для именинницы 🥰\nВот думаю, может отучиться на укладки, чтобы всякие разные делать 🤔\nНе элементарно на утюжок ,а прям все:\nИ локоны ,и волны Голливуд , и пучки 🫣\nЧто думаете ? Надо учиться?",
     "date": "2026-07-25T05:48:15+00:00",
@@ -350,7 +438,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-298",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-07-21T09:20:36+00:00",
     "link": "https://t.me/kohair777/298",
     "images": [],
@@ -358,6 +446,30 @@ export const telegramSnapshot: TelegramPost[] = [
       "src": "/tg/298-v.mp4"
     },
     "views": "112"
+  },
+  {
+    "id": "tg-297",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-07-14T15:20:38+00:00",
+    "link": "https://t.me/kohair777/297",
+    "images": [],
+    "views": "147"
+  },
+  {
+    "id": "tg-296",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-07-08T08:15:23+00:00",
+    "link": "https://t.me/kohair777/296",
+    "images": [],
+    "views": "152"
+  },
+  {
+    "id": "tg-295",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-07-08T08:14:37+00:00",
+    "link": "https://t.me/kohair777/295",
+    "images": [],
+    "views": "121"
   },
   {
     "id": "tg-293",
@@ -380,7 +492,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-290",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-07-06T11:36:20+00:00",
     "link": "https://t.me/kohair777/290",
     "images": [],
@@ -391,7 +503,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-291",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-07-06T11:36:20+00:00",
     "link": "https://t.me/kohair777/291",
     "images": [],
@@ -402,7 +514,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-292",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-07-06T11:36:20+00:00",
     "link": "https://t.me/kohair777/292",
     "images": [],
@@ -479,6 +591,22 @@ export const telegramSnapshot: TelegramPost[] = [
     "views": "115"
   },
   {
+    "id": "tg-278",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-06-12T07:04:56+00:00",
+    "link": "https://t.me/kohair777/278",
+    "images": [],
+    "views": "130"
+  },
+  {
+    "id": "tg-277",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-06-12T07:02:42+00:00",
+    "link": "https://t.me/kohair777/277",
+    "images": [],
+    "views": "115"
+  },
+  {
     "id": "tg-275",
     "text": "Процедура холодного восстановления\n\nЗапись в ЛС @kondrata_99",
     "date": "2026-06-11T06:37:20+00:00",
@@ -490,8 +618,16 @@ export const telegramSnapshot: TelegramPost[] = [
     "views": "109"
   },
   {
+    "id": "tg-274",
+    "text": "Публикация доступна только в Telegram",
+    "date": "2026-06-10T14:48:25+00:00",
+    "link": "https://t.me/kohair777/274",
+    "images": [],
+    "views": "99"
+  },
+  {
     "id": "tg-273",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-06-03T15:17:46+00:00",
     "link": "https://t.me/kohair777/273",
     "images": [],
@@ -533,7 +669,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-268",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-05-19T13:57:49+00:00",
     "link": "https://t.me/kohair777/268",
     "images": [
@@ -554,7 +690,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-265",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-05-09T15:01:28+00:00",
     "link": "https://t.me/kohair777/265",
     "images": [
@@ -564,7 +700,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-264",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-05-07T09:16:20+00:00",
     "link": "https://t.me/kohair777/264",
     "images": [
@@ -695,7 +831,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-233",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-04-12T13:59:12+00:00",
     "link": "https://t.me/kohair777/233",
     "images": [
@@ -896,7 +1032,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-200",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-03-13T11:45:27+00:00",
     "link": "https://t.me/kohair777/200",
     "images": [],
@@ -907,7 +1043,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-201",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-03-13T11:45:27+00:00",
     "link": "https://t.me/kohair777/201",
     "images": [],
@@ -918,7 +1054,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-202",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-03-13T11:45:27+00:00",
     "link": "https://t.me/kohair777/202",
     "images": [],
@@ -1049,7 +1185,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-165",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-02-26T09:22:27+00:00",
     "link": "https://t.me/kohair777/165",
     "images": [
@@ -1178,7 +1314,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-135",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2026-02-12T18:52:29+00:00",
     "link": "https://t.me/kohair777/135",
     "images": [
@@ -1195,7 +1331,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-131",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-11-06T08:49:14+00:00",
     "link": "https://t.me/kohair777/131",
     "images": [],
@@ -1206,7 +1342,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-130",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-11-06T08:48:42+00:00",
     "link": "https://t.me/kohair777/130",
     "images": [],
@@ -1217,7 +1353,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-129",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-11-06T08:48:11+00:00",
     "link": "https://t.me/kohair777/129",
     "images": [],
@@ -1268,7 +1404,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-122",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-09-01T17:07:30+00:00",
     "link": "https://t.me/kohair777/122",
     "images": [
@@ -1308,7 +1444,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-117",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-08-21T03:34:42+00:00",
     "link": "https://t.me/kohair777/117",
     "images": [
@@ -1409,7 +1545,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-100",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-08-13T05:03:48+00:00",
     "link": "https://t.me/kohair777/100",
     "images": [],
@@ -1453,7 +1589,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-94",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-08-08T09:08:47+00:00",
     "link": "https://t.me/kohair777/94",
     "images": [
@@ -1488,7 +1624,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-90",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-08-04T14:39:39+00:00",
     "link": "https://t.me/kohair777/90",
     "images": [
@@ -1498,7 +1634,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-91",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-08-04T14:39:39+00:00",
     "link": "https://t.me/kohair777/91",
     "images": [
@@ -1519,7 +1655,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-86",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-08-02T07:09:00+00:00",
     "link": "https://t.me/kohair777/86",
     "images": [
@@ -1673,7 +1809,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-22",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-07-31T10:05:09+00:00",
     "link": "https://t.me/kohair777/22",
     "images": [
@@ -1696,7 +1832,7 @@ export const telegramSnapshot: TelegramPost[] = [
   },
   {
     "id": "tg-6",
-    "text": "",
+    "text": "Публикация доступна только в Telegram",
     "date": "2025-07-31T08:58:12+00:00",
     "link": "https://t.me/kohair777/6",
     "images": [

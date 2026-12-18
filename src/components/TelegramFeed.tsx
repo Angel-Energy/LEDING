@@ -132,19 +132,41 @@ export function TelegramFeed() {
           <div className="mx-auto max-w-[960px]">
             <ChannelHeader name={name} avatar={avatar} />
 
+            {/* Архив: раскрывается над свежими постами */}
+            <AnimatePresence initial={false}>
+              {older.length > 0 && (
+                <motion.div
+                  key="older-posts"
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: "auto", opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+                  className="overflow-hidden"
+                >
+                  <div className="mb-5 grid items-start gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+                    {older.map((post, index) => (
+                      <PostBubble key={post.id} post={post} index={index} name={name} avatar={avatar} />
+                    ))}
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+
+            {/* Единая кнопка архива: идёт вместе с постами — её видно
+                и при свёрнутом, и при раскрытом архиве, и она всегда
+                позволяет свернуть открытые посты. */}
             {(hasHiddenOlder || canLoadRemote || older.length > 0) && (
-              <div className="mb-6 flex flex-wrap items-center justify-center gap-3">
-                {older.length > 0 && (
+              <div className="mb-6 flex justify-center">
+                {older.length > 0 ? (
                   <button
                     type="button"
                     onClick={() => setOlderShown(0)}
-                    className="btn-ghost px-6 py-3"
+                    className="btn-ghost px-8 py-3.5"
                   >
                     Скрыть предыдущие посты
                     <ChevronDown size={14} strokeWidth={2.2} />
                   </button>
-                )}
-                {(hasHiddenOlder || canLoadRemote) && (
+                ) : (
                   <button
                     type="button"
                     onClick={showMore}
@@ -166,26 +188,6 @@ export function TelegramFeed() {
                 )}
               </div>
             )}
-
-            {/* Архив: раскрывается над свежими постами */}
-            <AnimatePresence initial={false}>
-              {older.length > 0 && (
-                <motion.div
-                  key="older-posts"
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-                  className="overflow-hidden"
-                >
-                  <div className="mb-5 grid items-start gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-5">
-                    {older.map((post, index) => (
-                      <PostBubble key={post.id} post={post} index={index} name={name} avatar={avatar} />
-                    ))}
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
 
             {/* Свежие посты: слева старше, справа новее */}
             <div className="grid items-start gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-5">
